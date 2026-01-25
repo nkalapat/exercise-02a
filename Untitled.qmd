@@ -1,0 +1,12 @@
+---
+title: "notes.qmd"
+format: html
+---
+
+## Quarto
+
+Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+
+x <- 100
+print(x)
+log(x)
